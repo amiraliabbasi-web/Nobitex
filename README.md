@@ -1,6 +1,6 @@
 # Nobitex
 
-# Nubitex 💜
+# Nubitex 
 
 A modern cryptocurrency website UI.
 
