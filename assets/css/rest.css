@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+@font-face {
+    font-family: vazir;
+    src: url(../fonts/Vazirmatn-Black.woff2);
+}
+@font-face {
+    font-family: vazir2;
+    src: url(../fonts/Vazirmatn-Thin.woff2);
+}
+@font-face {
+    font-family: vazir3;
+    src: url(../fonts/Vazirmatn-Light.woff2);
+}
+header,
+main {
+    font-family: vazir;
+}
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
