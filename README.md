@@ -1,7 +1,5 @@
 # Nobitex
 
-# Nubitex 
-
 A modern cryptocurrency website UI.
 
 ### Built With
